@@ -26,6 +26,9 @@ sources:
   "0.2.2":
     url: "https://github.com/netease-im/tinyNET/archive/refs/tags/0.2.2.tar.gz"
     sha256: "15fd38b64eb4a1aab5f9f4d46fd79e312ee41d0d858788dd56500069d04b368c"
+  "0.2.3":
+    url: "https://github.com/netease-im/tinyNET/archive/refs/tags/0.2.3.tar.gz"
+    sha256: "b3130d56c57a9bb3e4170e6318fd0bc995e3ba3e12b075c641ac592e6dea26d0"
 patches:
   "0.1.4":
     - patch_file: "patches/0001-fix-crash-after-post-remove-socket-event.patch"
