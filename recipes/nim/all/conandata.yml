@@ -615,3 +615,91 @@ sources:
       x86_64:
         url: https://yx-web-nosdn.netease.im/package/1774246180648/nim-darwin-x64-10-9-80-4838-build-3453290.tar.gz
         sha256: ba9f3849c439f4edcc853fadf780df234669d7f222350d7d3b978942e0d8bbaf
+  "10.11.5":
+    Windows:
+      x86:
+        url: "https://yx-web-nosdn.netease.im/package/1789731450039/nim-win32-ia32-10-11-5-5104-build-3817162.tar.gz"
+        sha256: "ad7b720385cf7866cd1da60cedfcf33e260d238726849ebd5c032687f3cd5620"
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1789731455237/nim-win32-x64-10-11-5-5104-build-3817162.tar.gz"
+        sha256: "e56d37ac2f274e8445229ca8073b2c7a1bf55fee13e64c69bfd4eaab9693cee5"
+    Linux:
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1789731470344/nim-linux-x64-10-11-5-5104-build-3817162.tar.gz"
+        sha256: "bafa17b70c65afeab772a7c201459fbd8114f48b20922750511a7ab8014e9bc5"
+      armv8:
+        url: "https://yx-web-nosdn.netease.im/package/1789731474077/nim-linux-arm64-10-11-5-5104-build-3817162.tar.gz"
+        sha256: "9e9d5f5c04719138764e8932513caf0faec5dafd51b28250d7044514409e9057"
+    Macos:
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1789731427687/nim-darwin-x64-10-11-5-5104-build-3817162.tar.gz"
+        sha256: "0fe75f612a847d1d2242a95d3649fa01bb9053293c26d2c9484ee57781de19f3"
+      armv8:
+        url: "https://yx-web-nosdn.netease.im/package/1789731431386/nim-darwin-arm64-10-11-5-5104-build-3817162.tar.gz"
+        sha256: "d67841bc1eb6987b78a4f4493ae90a6b7f1289edad1a06238314b099698cde1e"
+  "10.11.6":
+    Windows:
+      x86:
+        url: "https://yx-web-nosdn.netease.im/package/1792393343589/nim-win32-ia32-10-11-6-5113-build-3875398.tar.gz"
+        sha256: "0cde0818c8a521c2278aa5999409ac60ca8fd887be88b07cd85e1884572aab27"
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1792393349453/nim-win32-x64-10-11-6-5113-build-3875398.tar.gz"
+        sha256: "05a99516df6e70f674bacae6285e03cc7998d7935e487db5eb25a1ea24120830"
+    Linux:
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1792393368983/nim-linux-x64-10-11-6-5113-build-3875398.tar.gz"
+        sha256: "60fcdf49f24c736df5f0fae4be699ec96df9ccccc58384ea66a4840315c7a684"
+      armv8:
+        url: "https://yx-web-nosdn.netease.im/package/1792393374404/nim-linux-arm64-10-11-6-5113-build-3875398.tar.gz"
+        sha256: "ea6857b9ee7a3ab57ce8b74e6ce31ce4e1cc6a90be77152aa97ba0cc680be1ea"
+    Macos:
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1792393317008/nim-darwin-x64-10-11-6-5113-build-3875398.tar.gz"
+        sha256: "8f540cf316200a43d81eb00c0e3d22f3d68343742777196777ba7e348773d2c2"
+      armv8:
+        url: "https://yx-web-nosdn.netease.im/package/1792393320183/nim-darwin-arm64-10-11-6-5113-build-3875398.tar.gz"
+        sha256: "752e4c78db53ec3ac69db3c3c391c484be1b51bd2945281e695d7f20d26f3b2e"
+  "10.11.10":
+    Windows:
+      x86:
+        url: "https://yx-web-nosdn.netease.im/package/1794221978712/nim-win32-ia32-10-11-10-5172-build-3940883.tar.gz"
+        sha256: "539546e2f17d6f06eb3b0f935ed191e51a849645bc44a3722474cb816afc3d36"
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1794221986517/nim-win32-x64-10-11-10-5172-build-3940883.tar.gz"
+        sha256: "674bcc73766231692a89cfa2a5981d8f98c9f8aad6052923aa28f939fae1937a"
+    Linux:
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1794222001952/nim-linux-x64-10-11-10-5172-build-3940883.tar.gz"
+        sha256: "49a04732ab78c280251a9ffb7e018651c9f412f697750974d857365a1e6082ab"
+      armv8:
+        url: "https://yx-web-nosdn.netease.im/package/1794222012949/nim-linux-arm64-10-11-10-5172-build-3940883.tar.gz"
+        sha256: "93eedc39b22984a5946aa0c6d1fe81a1e4e4ae683065bc3f7c19c8520e24b3cc"
+    Macos:
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1794221963833/nim-darwin-x64-10-11-10-5172-build-3940883.tar.gz"
+        sha256: "0a5944227b9bf7ced13aff1dafa112830d33411da171489ee7b761ccbcbae1a7"
+      armv8:
+        url: "https://yx-web-nosdn.netease.im/package/1794221970475/nim-darwin-arm64-10-11-10-5172-build-3940883.tar.gz"
+        sha256: "d1fc800efc9516de14bf88bc1e75d2ee2fa2be5d2f2285dfbe624661f46aaf48"
+  "10.11.15":
+    Windows:
+      x86:
+        url: "https://yx-web-nosdn.netease.im/package/1796120123629/nim-win32-ia32-10-11-15-5302-build-4008334.tar.gz"
+        sha256: "7b0a500ec71af90ea86e65fcf029d1770819f25e65c11c099f5a674f5050a459"
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1796120127074/nim-win32-x64-10-11-15-5302-build-4008334.tar.gz"
+        sha256: "0241a70ce08da1efae8c7f1b250625b02c9bd7d9803677a54e439fe994746754"
+    Linux:
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1796120141798/nim-linux-x64-10-11-15-5302-build-4008334.tar.gz"
+        sha256: "316b37259e59e02eb199cf230d69001eb25252da9836aacfce6623be07e0a70a"
+      armv8:
+        url: "https://yx-web-nosdn.netease.im/package/1796120145235/nim-linux-arm64-10-11-15-5302-build-4008334.tar.gz"
+        sha256: "9803c2b18b936330415ae25206621c3a4bdadf55b0596c0f7bd0b1feb02d35ef"
+    Macos:
+      x86_64:
+        url: "https://yx-web-nosdn.netease.im/package/1796120089767/nim-darwin-x64-10-11-15-5302-build-4008334.tar.gz"
+        sha256: "767a469ca02fdeb9adec9d378dada3b0fd30e4a1defcbb023293c7db0dce6c02"
+      armv8:
+        url: "https://yx-web-nosdn.netease.im/package/1796120099804/nim-darwin-arm64-10-11-15-5302-build-4008334.tar.gz"
+        sha256: "c041fb75b26e57031d0990f53704da376c46287b52d9b7e8de4a5772ffd5a0d3"
